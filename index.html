@@ -131,7 +131,7 @@ heroIdx = (i + 2) % 2;
 heroTrack.style.transform = "translateX(-" + (heroIdx * 100) + "%)";
 heroDots.forEach((d, j) => d.classList.toggle("on", j === heroIdx));
 }
-function heroAuto(){ clearInterval(heroTimer); heroTimer = setInterval(() => goSlide(heroIdx + 1), 5000); }
+function heroAuto(){ clearInterval(heroTimer); heroTimer = setInterval(() => goSlide(heroIdx + 1), 3000); }
 heroDots.forEach(d => d.addEventListener("click", () => { goSlide(Number(d.dataset.slide)); heroAuto(); }));
 const heroBanner = document.getElementById("heroBanner");
 heroBanner.addEventListener("mouseenter", () => clearInterval(heroTimer));
